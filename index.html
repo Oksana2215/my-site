@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10110f">
+  <meta name="description" content="Попробуйте вайбкодинг: за 7 дней соберите первый сайт с ИИ, получите план обучения и узнайте, как работают курсы с правами перепродажи.">
+  <title>Вайбкодинг с нуля — 7 дней, чтобы попробовать</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./subscription.css">
+  <script src="./subscription.js" defer></script>
+</head>
+<body id="top">
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+  <div class="page-grid" aria-hidden="true"></div>
+  <div class="page-glow page-glow-one" aria-hidden="true"></div>
+  <div class="page-glow page-glow-two" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Вайбкодинг — в начало">
+      <span class="wordmark-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span>vibe<span class="wordmark-light">/start</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Навигация по странице">
+      <a href="#how">Как это работает</a>
+      <a href="#inside">Что внутри</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <a class="header-cta" href="#gift">Забрать 7 дней <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> ПРАКТИЧЕСКИЙ СТАРТ В ИИ-РАЗРАБОТКЕ</div>
+        <h1>Есть идея?<br>Собери её<br><span class="highlight">с помощью ИИ.</span></h1>
+        <p class="hero-lead">Попробуй вайбкодинг на практике: собери сайт, упакуй идею и пойми, как превратить навыки в цифровой продукт — без опыта в программировании.</p>
+        <div class="hero-actions" id="gift">
+          <a class="button button-primary max-link" href="https://max.ru/" target="_blank" rel="noopener noreferrer">
+            Получить 7 дней бесплатно <span class="button-arrow" aria-hidden="true">↗</span>
+          </a>
+          <span class="button-note">Подарок и инструкции — в канале MAX</span>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-avatars" aria-hidden="true"><span>V</span><span>AI</span><span>+</span></div>
+          <p><strong>Начни с одного запроса</strong><br>и двигайся в своём темпе</p>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Пример интерфейса создания сайта с помощью ИИ">
+        <div class="visual-orbit orbit-outer"></div>
+        <div class="visual-orbit orbit-inner"></div>
+        <div class="visual-spark spark-one">✳</div>
+        <div class="visual-spark spark-two">✦</div>
+        <div class="editor-card">
+          <div class="editor-topbar">
+            <div class="window-dots"><i></i><i></i><i></i></div>
+            <span>твой первый проект</span>
+            <span class="editor-menu">···</span>
+          </div>
+          <div class="editor-content">
+            <div class="editor-label"><span class="tiny-star">✳</span> AI BUILDER <span class="editor-state">ГОТОВ</span></div>
+            <div class="prompt-box">
+              <span class="prompt-mark">&gt;</span>
+              <p id="ai-prompt" aria-label="Создай стильную страницу для моего проекта. Добавь яркий заголовок и форму.">Создай стильную страницу<br>для моего проекта. Добавь<br>яркий заголовок и форму.</p>
+              <span class="typing-cursor"></span>
+            </div>
+            <div class="build-status"><span class="status-check">✓</span><span>Структура страницы</span><span class="status-done">готово</span></div>
+            <div class="build-status"><span class="status-check">✓</span><span>Визуальный стиль</span><span class="status-done">готово</span></div>
+            <div class="build-status build-active"><span class="status-loader"></span><span>Добавляем детали</span><span class="status-progress">почти</span></div>
+            <div class="site-preview">
+              <div class="preview-nav"><span class="preview-logo">studio<span>°</span></span><span class="preview-links">О нас　 Проекты　 Контакт</span><span class="preview-menu">☰</span></div>
+              <div class="preview-body">
+                <span class="preview-tag">ИДЕЯ → РЕЗУЛЬТАТ</span>
+                <strong>Создай то,<br>чего ещё нет.</strong>
+                <div class="preview-button">Начать проект <span>↗</span></div>
+              </div>
+              <div class="preview-orb"></div>
+            </div>
+          </div>
+        </div>
+        <div class="floating-note note-top"><span class="note-icon">✦</span><span><b>Код не нужен</b><small>Нужна только идея</small></span></div>
+        <div class="floating-note note-bottom"><span class="note-check">✓</span><span><b>Первый сайт</b><small>Собран вместе с ИИ</small></span></div>
+        <div class="visual-caption"><span class="caption-line"></span> ТВОЯ ИДЕЯ МОЖЕТ СТАТЬ ПРОЕКТОМ</div>
+      </div>
+      <div class="hero-index"><span>01</span> / 04</div>
+    </section>
+
+    <section class="ticker" aria-label="Практические навыки">
+      <div class="ticker-track">
+        <span>САЙТЫ С ИИ <b>✳</b></span><span>УПАКОВКА СОЦСЕТЕЙ <b>✳</b></span><span>ИИ-ПОМОЩНИКИ <b>✳</b></span><span>РЕКЛАМА <b>✳</b></span><span>ЦИФРОВЫЕ ПРОДУКТЫ <b>✳</b></span>
+        <span aria-hidden="true">САЙТЫ С ИИ <b>✳</b></span><span aria-hidden="true">УПАКОВКА СОЦСЕТЕЙ <b>✳</b></span><span aria-hidden="true">ИИ-ПОМОЩНИКИ <b>✳</b></span><span aria-hidden="true">РЕКЛАМА <b>✳</b></span><span aria-hidden="true">ЦИФРОВЫЕ ПРОДУКТЫ <b>✳</b></span>
+      </div>
+    </section>
+
+    <section class="intro section-wrap" id="how">
+      <div class="section-kicker"><span>01</span> / ТВОЙ ТЕСТ-ДРАЙВ</div>
+      <div class="intro-grid scroll-reveal">
+        <h2>Сначала попробуй.<br><span class="muted-heading">Потом решай.</span></h2>
+        <div class="intro-description">
+          <p>Тебе не нужно верить на слово. Получи бесплатный доступ на 7 дней, пройди первые шаги и посмотри, подходит ли тебе такой формат обучения.</p>
+          <a class="text-link" href="#inside">Посмотреть, чему научишься <span>↘</span></a>
+        </div>
+      </div>
+      <div class="steps-grid scroll-reveal">
+        <article class="step-card">
+          <span class="step-number">01</span>
+          <div class="step-icon icon-spark">✳</div>
+          <h3>Подпишись в MAX</h3>
+          <p>Перейди в канал и найди инструкцию, как активировать подарок и начать.</p>
+          <span class="step-line"></span>
+        </article>
+        <article class="step-card">
+          <span class="step-number">02</span>
+          <div class="step-icon icon-window">⌘</div>
+          <h3>Собери первый проект</h3>
+          <p>Попробуй создавать страницы и другие материалы, объясняя ИИ, что тебе нужно.</p>
+          <span class="step-line"></span>
+        </article>
+        <article class="step-card">
+          <span class="step-number">03</span>
+          <div class="step-icon icon-check">↗</div>
+          <h3>Выбери свой маршрут</h3>
+          <p>Продолжай с доступными уроками или изучи полную программу и условия покупки.</p>
+          <span class="step-line"></span>
+        </article>
+      </div>
+    </section>
+
+    <section class="inside section-wrap" id="inside">
+      <div class="section-kicker"><span>02</span> / ПРАКТИКА ВМЕСТО ТЕОРИИ</div>
+      <div class="inside-heading scroll-reveal">
+        <h2>Навыки, которые<br>можно <span class="highlight">сразу применять.</span></h2>
+        <p>Маршрут от первой идеи до цифровой упаковки. ИИ помогает делать, ты задаёшь направление и принимаешь решения.</p>
+      </div>
+      <div class="curriculum">
+        <article class="curriculum-item scroll-reveal">
+          <span class="curriculum-count">01</span><span class="curriculum-icon">⌘</span>
+          <div><h3>Сайты и страницы</h3><p>Собери сайт или страницу проекта с помощью ИИ — от структуры до деталей.</p></div>
+          <span class="curriculum-type">ПРАКТИКА</span>
+        </article>
+        <article class="curriculum-item scroll-reveal">
+          <span class="curriculum-count">02</span><span class="curriculum-icon">◈</span>
+          <div><h3>Упаковка соцсетей</h3><p>Сформулируй позиционирование и подготовь основу для визуала и контента.</p></div>
+          <span class="curriculum-type">КОНТЕНТ</span>
+        </article>
+        <article class="curriculum-item scroll-reveal">
+          <span class="curriculum-count">03</span><span class="curriculum-icon">↗</span>
+          <div><h3>Реклама и продвижение</h3><p>Разберись, как подготовить предложение, материалы и план рекламного запуска.</p></div>
+          <span class="curriculum-type">МАРКЕТИНГ</span>
+        </article>
+        <article class="curriculum-item scroll-reveal">
+          <span class="curriculum-count">04</span><span class="curriculum-icon">✳</span>
+          <div><h3>ИИ-помощники для продаж</h3><p>Продумай сценарии помощника, который отвечает на вопросы и помогает клиенту сориентироваться.</p></div>
+          <span class="curriculum-type">АВТОМАТИЗАЦИЯ</span>
+        </article>
+        <article class="curriculum-item scroll-reveal">
+          <span class="curriculum-count">05</span><span class="curriculum-icon">∞</span>
+          <div><h3>Цифровые продукты с лицензией</h3><p>Изучи модель перепродажи курсов с правами перепродажи и варианты применения навыков.</p></div>
+          <span class="curriculum-type">МОДЕЛЬ</span>
+        </article>
+      </div>
+      <p class="access-note"><span>i</span> В ознакомительном доступе могут быть как бесплатные, так и платные уроки. Условия и цена платных материалов указываются отдельно до оплаты.</p>
+    </section>
+
+    <section class="license-section">
+      <div class="license-inner section-wrap">
+        <div class="license-art scroll-reveal" aria-hidden="true">
+          <div class="license-ring ring-a"></div><div class="license-ring ring-b"></div>
+          <div class="license-token"><span>100</span><sup>%</sup><small>ПРАВА ПЕРЕПРОДАЖИ</small></div>
+          <span class="license-star star-a">✳</span><span class="license-star star-b">✦</span>
+        </div>
+        <div class="license-copy scroll-reveal">
+          <div class="section-kicker"><span>03</span> / МОДЕЛЬ ПЕРЕПРОДАЖИ</div>
+          <h2>Покупатель может<br>стать <span class="highlight">продавцом.</span></h2>
+          <p>В курсе рассматриваются цифровые продукты с правами перепродажи. По условиям лицензии, покупатель может перепродавать курс и получать 100% суммы перепродажи — автор курса не удерживает свою комиссию.</p>
+          <p class="license-disclaimer">До покупки обязательно ознакомься с лицензией Goodly.pro, правилами платформы и возможными комиссиями платёжных сервисов. Доход не гарантирован и зависит от твоих действий.</p>
+          <a class="text-link" href="#faq">Подробнее об условиях <span>↘</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="bonus section-wrap">
+      <div class="bonus-card scroll-reveal">
+        <div class="bonus-content">
+          <div class="section-kicker"><span>БОНУС</span> / ЕСЛИ ТЫ ЕЩЁ НЕ В MAX</div>
+          <h2>Канала ещё нет?<br><span class="highlight">Поможем начать.</span></h2>
+          <p>Вместе с подарком получишь простую инструкцию: как создать канал в MAX и подготовить его к первым публикациям.</p>
+          <a class="text-link max-link" href="https://max.ru/" target="_blank" rel="noopener noreferrer">Открыть MAX <span>↗</span></a>
+        </div>
+        <div class="bonus-graphic" aria-hidden="true">
+          <div class="bonus-grid"></div>
+          <div class="phone-card">
+            <div class="phone-speaker"></div>
+            <div class="phone-channel"><span class="channel-avatar">v.</span><span><b>Мой новый канал</b><small>Пока здесь тихо…</small></span><i>•••</i></div>
+            <div class="channel-post">
+              <span class="post-label">ПЕРВАЯ ПУБЛИКАЦИЯ</span>
+              <strong>Привет! Здесь<br>будет много идей ✳</strong>
+              <span class="post-line"></span><span class="post-line short"></span>
+            </div>
+            <div class="phone-tab"><span>⌂</span><span>⌕</span><span>✉</span><span>◉</span></div>
+          </div>
+          <span class="bonus-star">✳</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq section-wrap" id="faq">
+      <div class="section-kicker"><span>04</span> / ЧЕСТНО О ВАЖНОМ</div>
+      <div class="faq-grid scroll-reveal">
+        <div><h2>Перед тем,<br>как начать.</h2><p>Без мелкого шрифта и обещаний лёгких денег — только то, что важно знать до подписки.</p></div>
+        <div class="faq-list">
+          <details open>
+            <summary>Что входит в подарок на 7 дней?<span class="faq-plus"></span></summary>
+            <p>Это ознакомительный доступ к материалам курса на 7 дней. Внутри могут быть бесплатные уроки и предложения платных уроков. Условия оплаты показываются отдельно; платные материалы не становятся бесплатными автоматически.</p>
+          </details>
+          <details>
+            <summary>Нужно ли уметь программировать?<span class="faq-plus"></span></summary>
+            <p>Нет, начинать можно без навыков программирования. Ты будешь формулировать задачи для ИИ, проверять его ответы и постепенно разбираться в результате.</p>
+          </details>
+          <details>
+            <summary>Как получить доступ и инструкцию по MAX?<span class="faq-plus"></span></summary>
+            <p>Перейди по кнопке в канал MAX и следуй инструкции в закреплённой публикации. Если канала у тебя пока нет, там же будет подсказка, как его создать.</p>
+          </details>
+          <details>
+            <summary>Правда ли, что я получу 100% от перепродажи?<span class="faq-plus"></span></summary>
+            <p>Заявленные права перепродажи позволяют получать 100% суммы перепродажи без комиссии автору курса. До оплаты проверь сам текст лицензии Goodly.pro: могут применяться правила платформы, платёжных сервисов и налоги. Продажи и доход не гарантируются.</p>
+          </details>
+          <details>
+            <summary>Обязательно ли покупать полный курс?<span class="faq-plus"></span></summary>
+            <p>Нет. Семь дней нужны, чтобы попробовать формат и самостоятельно решить, хочется ли продолжать. Полный курс можно приобрести отдельно, изучив его содержание и условия.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta section-wrap">
+      <div class="final-panel scroll-reveal">
+        <span class="final-glint" aria-hidden="true">✳</span>
+        <div class="section-kicker"><span>ТВОЙ СЛЕДУЮЩИЙ ШАГ</span></div>
+        <h2>Идея уже есть.<br><span class="highlight">Пора попробовать.</span></h2>
+        <p>Забери 7 дней ознакомительного доступа и начни с первого проекта.</p>
+        <a class="button button-primary max-link" href="https://max.ru/" target="_blank" rel="noopener noreferrer">Получить подарок в MAX <span class="button-arrow" aria-hidden="true">↗</span></a>
+        <small>Без обязательства покупать полный курс</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap">
+    <a class="wordmark footer-mark" href="#top"><span class="wordmark-icon" aria-hidden="true"><span></span><span></span><span></span></span><span>vibe<span class="wordmark-light">/start</span></span></a>
+    <p>Осваивай инструменты. Создавай своё.</p>
+    <a href="#faq">Условия доступа и перепродажи</a>
+    <span>© <span id="current-year"></span></span>
+  </footer>
+  <div class="toast" id="link-toast" role="status" aria-live="polite"></div>
+</body>
+</html>
